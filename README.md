@@ -87,3 +87,7 @@ For any questions please contact us:
 * **Saeed Fathollahzadeh**: saeed.fathollahzadeh@concordia.ca, s.fathollahzadeh@gmail.com
 * **Essam Mansour** : essam.mansour@concordia.ca
 * **Matthias Boehm**: matthias.boehm@tu-berlin.de
+
+## License
+
+Copyright 2026 Concordia Data Systems (CoDS) Lab, Concordia University, and the authors. Licensed under the [Apache License 2.0](LICENSE.txt).

@@ -1,9 +1,14 @@
 # CatDB: Data-catalog-guided, LLM-based Generation of Data-centric ML Pipelines
 
-![Overview](images/workflow.png)
+CatDB uses LLMs to generate machine learning pipelines for a given dataset. The pipelines cover data cleaning, data augmentation, feature engineering and model selection. CatDB guides the LLM with rules that it derives from the data catalog. It also validates each pipeline and fixes its errors.
 
-**Overview:** CatDB a comprehensive, LLM-guided generator of data-centric ML pipelines that utilizes available data catalog information. We incorporate data profiling information and user descriptions into a chain of LLM prompts for data cleaning/augmentation, feature engineering, and model selection. Additionally, we devise a robust framework for managing the LLM interactions and handling errors through pipeline modifications and a knowledge base of error scenarios.
+**Paper:** [CatDB: Data-catalog-guided, LLM-based Generation of Data-centric ML Pipelines](https://www.vldb.org/pvldb/vol18/p2639-fathollahzadeh.pdf), PVLDB 18(8), 2025. [SIGMOD 2025 demo](https://doi.org/10.1145/3722212.3725097)
 
+**Main result:** Accuracy comparable to or better than existing LLM-based systems and AutoML tools, and up to orders of magnitude faster on large datasets.
+
+[Installation](#installation) | [Quickstart](#quickstart) | [Publications](#publications)
+
+![CatDB workflow](images/workflow.png)
 
 Resource        | Links
 ----------------|------

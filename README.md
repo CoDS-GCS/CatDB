@@ -90,4 +90,4 @@ For any questions please contact us:
 
 ## License
 
-Copyright 2026 Concordia Data Systems (CoDS) Lab, Concordia University, and the authors. Licensed under the [Apache License 2.0](LICENSE.txt).
+Copyright 2024 Saeed Fathollahzadeh, Essam Mansour, and Matthias Boehm. Copyright 2026 Concordia Data Systems (CoDS) Lab, Concordia University, and the authors. Licensed under the [Apache License 2.0](LICENSE.txt).
